@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+target/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+
+# Operating system files
+.DS_Store
+Thumbs.db
